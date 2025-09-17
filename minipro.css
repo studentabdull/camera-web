@@ -1,0 +1,140 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Poppins", sans-serif
+}
+
+.main{
+    background: url(alexander-polous-WLfMCj2uWGU-unsplash.jpg);
+    
+    height: 100vh;
+    background-size: cover;
+}
+
+.btn-one i{
+    color: white;
+    font-size: 40px;
+    font-weight: 700;
+    position: absolute;
+    left: 16px;
+    line-height: 60px;
+    transition:all 0.3s linear;
+}
+
+
+
+.side-bar{
+    position: fixed;
+    left: -300px;
+    height: 100vh;
+    width: 300px;
+    background-color: rgba(16, 4, 4, 0.768);
+    box-shadow: 0 0 6px rgba(16, 4, 4, 0.768);
+    transition:all 0.3s linear;
+}
+
+.side-bar .logo{
+    position: absolute;
+    width: 100%;
+    height: 60px;
+    line-height: 60px;
+    box-shadow: 0 0 4px rgba(52, 176, 7, 0.455);
+
+}
+
+.side-bar .logo a{
+    position: absolute;
+    left: 5%;
+    color: white;
+    font-size: 40px;
+    text-decoration: none;
+    font-weight: 500px;
+}
+
+.cut-btn i{
+    color: gray;
+    font-size: 25px;
+    position: absolute;
+    left: 270px;
+    top:15px;
+    transition:all 0.3s linear;
+}
+
+.side-bar .btn{
+    color: white;
+    width: 100%;
+    position: absolute;
+    top: 80px;
+    
+
+}
+
+.side-bar li{
+    margin:9px;
+    padding: 14px 20px;
+}
+
+.side-bar .btn i{
+    font-size: 25px;
+    padding-right: 8px;
+}
+
+.side-bar .btn a{
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+
+}
+
+
+.side-bar .socil-media{
+    opacity: 1.05;
+    position: absolute;
+    left: 30%;
+
+    bottom: 50px;
+}
+
+.side-bar .socil-media i{
+    color: white;
+    padding-right: 5px;
+    font-size: 20px;
+    opacity: 0.5;
+}
+
+#check{
+    display: none;
+}
+
+.side-bar .btn li:hover{
+    box-shadow: 0 0 4px rgba(52, 176, 7, 0.455);
+}
+
+.btn-one i:hover{
+    font-size: 45px;
+
+}
+
+.cut-btn i:hover{
+    cursor: pointer;
+    font-size: 30px;
+}
+
+.socil-media i:hover{
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+#check:checked ~ .side-bar{
+    left: 0;
+}
+
+#check:checked ~ .btn-one{
+    opacity: 0;
+}
+
+#checked:checked ~ .cut-btn i{
+    opacity: 1;
+}
+
+
